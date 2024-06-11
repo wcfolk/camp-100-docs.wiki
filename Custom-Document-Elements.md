@@ -54,3 +54,8 @@ An example of a table is shown below:
     \label{tab:example-table}
 \end{table}
 ```
+
+## Watermarks
+A watermark has been configured to be automatically applied to the document when it is either in `draft` or `proof` status. This status is set through the `\documentsetup` command (further information on this available in [The Templates](#the-templates)). 
+
+A watermark will not be visible if the document is in any other version, however the document version will be printed on the back page of the document in the document build information box.
