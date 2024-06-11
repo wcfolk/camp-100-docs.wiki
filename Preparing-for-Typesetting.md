@@ -1,0 +1,15 @@
+If you need a document to be typeset into LaTeX, please contact Thomas as soon as possible so its in his schedule! It helps to know the vague outline of content (e.g. will there be lots of complex tables, or will is just be paragraphs of text?) as this can drastically change the time it takes to typeset a document.
+
+The content to go in the document should be produced as a Google Doc, with tables made available as Google Sheets files. Any images to be typeset should be saved separate to the document as .png or .jpeg files.
+
+Once you have a final draft ready to go, please send this to Thomas who will typeset it and make a proof copy available. You should check through this thoroughly to ensure it is correct. Once you are happy, the proof watermark will be removed and a final copy made available to the document owner.
+
+## Information Required
+When documents are to be prepared to be typeset, you need to know the following things:
+* Title of the Document
+* Subtitle (or humorous remark) of the Document
+* Publish date of the document
+* If you want the document to use the [long](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-report.pdf) or [short](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-article.pdf) template
+
+## Structuring the Google Doc to be Typeset
+When you come to structure the Google Doc which needs to be typeset, do not worry about exciting formatting - this will mostly be ignored in the typesetting processed. The most important thing to do, is to ensure that headings used are the built-in headings within Google Docs, not random font sizes. If you don't want to use the built in headings for whatever reason, prepend the heading text with `(h1)` for top level headings, `(h2)` for the second level and so on. 
