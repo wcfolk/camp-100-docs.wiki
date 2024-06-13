@@ -14,7 +14,7 @@ When documents are to be prepared to be typeset, you need to know the following 
 ## Structuring the Google Doc to be Typeset
 When you come to structure the Google Doc which needs to be typeset, do not worry about exciting formatting - this will mostly be ignored in the typesetting processed. The most important thing to do, is to ensure that headings used are the built-in headings within Google Docs, not random font sizes. If you don't want to use the built in headings for whatever reason, prepend the heading text with `(h1)` for top level headings, `(h2)` for the second level and so on. 
 
-## Checking the Proof Copy
+# Checking the Proof Copy
 Once the document has been typeset, it will be returned to the document owner with a `proof` watermark (therefore meaning it should not be published in this state!)
 
 It is the responsibility of the document owner to ensure that the document is correct, and all formatting requested has been translated into the typeset document. Please raise any issues with the document as soon as possible so that there is time to correct them before publication.
