@@ -9,7 +9,7 @@ When documents are to be prepared to be typeset, you need to know the following 
 * Title of the Document
 * Subtitle (or humorous remark) of the Document
 * Publish date of the document
-* If you want the document to use the [long](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-report.pdf) or [short](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-article.pdf) template
+* If you want the document to use the [long](https://wcfolk.github.io/camp-100-docs/00-templates/demo-doc-report.pdf) or [short](https://wcfolk.github.io/camp-100-docs/00-templates/demo-doc-article.pdf) template
 
 ## Structuring the Google Doc to be Typeset
 When you come to structure the Google Doc which needs to be typeset, do not worry about exciting formatting - this will mostly be ignored in the typesetting processed. The most important thing to do, is to ensure that headings used are the built-in headings within Google Docs, not random font sizes. If you don't want to use the built in headings for whatever reason, prepend the heading text with `(h1)` for top level headings, `(h2)` for the second level and so on. 
