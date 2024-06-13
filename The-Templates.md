@@ -5,11 +5,11 @@ The templates are setup such that the only thing which differentiates between th
 * `[doc subtitle]` - the subtitle of the document
 * `[publish date]` - the date at which the document will be published
 * `[internal doc id]` - an internal id used to represent the document, for example `payment-policy-v1a`
-* `[version]` - the version of the document (see [Watermarks](#watermarks) section below)
+* `[version]` - the version of the document (see [Watermarks](https://github.com/wcfolk/camp-100-docs/wiki/Custom-Document-Elements#tables) section below)
 * `[content]` - the content in the document
 
 ## Long Document Template
-The long document template uses the `report` LaTeX class, thus allowing us to use Chapters & Parts. Chapters are, realistically, the top-most heading that we will need to use; they are setup to force a new page at the start of a chapter and add a graphical element in the top right hand corner of the page in keeping with the overall document styling. [Example of the Long Document Template](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-report.pdf).
+The long document template uses the `report` LaTeX class, thus allowing us to use Chapters & Parts. Chapters are, realistically, the top-most heading that we will need to use; they are setup to force a new page at the start of a chapter and add a graphical element in the top right hand corner of the page in keeping with the overall document styling. [Example of the Long Document Template](https://wcfolk.github.io/camp-100-docs/00-templates/demo-doc-report.pdf).
 
 An example of the Long Document Template outline code can be seen below:
 ```latex
@@ -32,7 +32,7 @@ An example of the Long Document Template outline code can be seen below:
 ```
 
 ## Short Document Template
-The short document template uses the `article` LaTeX class, therefore the top-most heading we can use are Sections. These are styled the same as Sections in the long document therefore there is no page-break before the start of a new section. There is no table of contents in the Short Document Template. [Example of the Short Document Template](https://wcfolk.github.io/camp-100-docs/00-templates/dev-doc-article.pdf).
+The short document template uses the `article` LaTeX class, therefore the top-most heading we can use are Sections. These are styled the same as Sections in the long document therefore there is no page-break before the start of a new section. There is no table of contents in the Short Document Template. [Example of the Short Document Template](https://wcfolk.github.io/camp-100-docs/00-templates/demo-doc-article.pdf).
 
 An example of the short document template outline code can be seen below:
 ```latex
