@@ -5,7 +5,7 @@ The templates are setup such that the only thing which differentiates between th
 * `[doc subtitle]` - the subtitle of the document
 * `[publish date]` - the date at which the document will be published
 * `[internal doc id]` - an internal id used to represent the document, for example `payment-policy-v1a`
-* `[version]` - the version of the document (see [Watermarks](https://github.com/wcfolk/camp-100-docs/wiki/Custom-Document-Elements#tables) section below)
+* `[version]` - the version of the document (see [Watermarks](https://github.com/wcfolk/camp-100-docs/wiki/Custom-Document-Elements#watermarks))
 * `[content]` - the content in the document
 
 ## Long Document Template
