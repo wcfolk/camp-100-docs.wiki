@@ -6,6 +6,7 @@ The templates are setup such that the only thing which differentiates between th
 * `[publish date]` - the date at which the document will be published
 * `[internal doc id]` - an internal id used to represent the document, for example `payment-policy-v1a`
 * `[version]` - the version of the document (see [Watermarks](https://github.com/wcfolk/camp-100-docs/wiki/Custom-Document-Elements#watermarks))
+* `[language]` - the language of the document, using [ISO 639 Language Code](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)
 * `[content]` - the content in the document
 
 ## Long Document Template
@@ -17,7 +18,7 @@ An example of the Long Document Template outline code can be seen below:
 
 \input{../global-preamble.tex}
 
-\documentsetup{[doc title]}{[doc subtitle]}{[publish date]}{[internal doc id]}{[version]}
+\documentsetup{[doc title]}{[doc subtitle]}{[publish date]}{[internal doc id]}{[language]}{[version]}
 
 \begin{document}
 \makedocumenttitlepage
@@ -40,7 +41,7 @@ An example of the short document template outline code can be seen below:
 
 \input{../global-preamble.tex}
 
-\documentsetup{[doc title]}{[doc subtitle]}{[publish date]}{[internal doc id]}{[version]}
+\documentsetup{[doc title]}{[doc subtitle]}{[publish date]}{[internal doc id]}{[language]}{[version]}
 
 \begin{document}
 \makedocumenttitlepage
