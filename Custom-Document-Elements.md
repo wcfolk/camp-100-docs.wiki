@@ -62,6 +62,21 @@ An example of a table is shown below:
 \end{table}
 ```
 
+## QR Codes
+It may be pertinent to add QR codes to documents to enable easy access to links when the document is printed. A wrapper for a number of commands has been constructed:
+```latex
+\insertqrcode{[URL]}{[link name]}
+```
+
+The URL should be a full URL, including protocol, for example `https://juiceofthecat.com`. The URL should be no longer than 80 characters, as that is the maximum size which the QR code is able to be - a short URL should be used in the event that the original URL is too long.
+
+The link name is displayed below the QR code, which is a hyperlink to the same link for those readers who are reading the document on a computer / smart device where they cannot scan the QR code. The link name should be short enough that it fits directly under the QR code, on a single line. It **should not** split onto two lines.
+
+An example of the command in action can be seen below:
+```latex
+\insertqrcode{https://juiceofthecat.com}{Juice of the Cat}
+```
+
 ## Watermarks
 A watermark has been configured to be automatically applied to the document when it is either in `draft` or `proof` status. This status is set through the `\documentsetup` command (further information on this available in [The Templates](https://github.com/wcfolk/camp-100-docs/wiki/The-Templates). 
 
