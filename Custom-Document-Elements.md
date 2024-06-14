@@ -10,12 +10,19 @@ A back page has been developed using TikZ which inserts coloured bars at the top
 
 The back page is generated using the custom command `\makedocumentbackpage`, with all the information provided in the preamble using the `\documentsetup` command.
 
-### Callouts
+## Callouts
 Callouts have been developed to be used to emphasise content to the reader of the document, three different colours have been made available which use shades of the Camp 100 orange, red and green colours. They are inserted as follows, where `color` is substituted for either `green`, `orange`, or `red`:
 ```latex
 \begin{callout-color}{callout title}
 callout content
 \end{callout-color}
+```
+
+Alternatively, there are bold callouts which can be used. These do not have space for header text - rather they just contain body text. The colours used are the same as that of the standard callouts. The generic syntax can be seen below:
+```latex
+\begin{callout-bold-color}
+blah
+\end{callout-bold-color}
 ```
 
 ## Internal Links
@@ -59,3 +66,34 @@ An example of a table is shown below:
 A watermark has been configured to be automatically applied to the document when it is either in `draft` or `proof` status. This status is set through the `\documentsetup` command (further information on this available in [The Templates](https://github.com/wcfolk/camp-100-docs/wiki/The-Templates). 
 
 A watermark will not be visible if the document is in any other version, however the document version will be printed on the back page of the document in the document build information box.
+
+## TikZ Diagrams
+For aesthetics (and because Thomas enjoys causing himself suffering), all diagrams should be constructed using TikZ where possible. Custom node styles should be designed where possible, and these should be put into the `global-preamble.tex` file. Where there are multiple styles of a single thing, a generic style should be created with the differentiating styles either applied locally to the node (at the use of the `\node` command) or in additional node styles which are defined globally only for that option.
+
+Note in the examples shown as part of each styles explanation, the content should be placed within begin and end `tikzpicture` blocks.
+
+### Speech Callouts
+*Designed for Info Pack*
+
+A speech callout has been designed. It has a number of different node definition options:
+* `c100-speech-callout` defines all options for the callout, with a right pointing pointer
+* `c100-sc-left` points the pointer left
+* `fill=[accent_color]` allows the local definition of a different coloured callout (use the pre-defined accent colors). Note the callouts default to the `c100-green` so Green does not require local definition.
+
+An example of a speech callout at (0,0) which is green and has a right pointing pointer:
+```latex
+\node[c100-speech-callout] at (0,0)
+      {\parbox{0.4\textwidth}{1here is a thing blah blah blah blah blah blah blah blah} };
+```
+
+An example of a speech callout at (0,0) which is red and has a right pointing pointer:
+```latex
+\node[c100-speech-callout, fill=c100-red] at (0,0)
+      {\parbox{0.4\textwidth}{1here is a thing blah blah blah blah blah blah blah blah} };
+```
+
+An example of a speech callout at (0,0) which is orange and has a left pointing pointer:
+```latex
+\node[c100-speech-callout, c100-sc-left, fill=c100-orange] at (0,0)
+      {\parbox{0.4\textwidth}{1here is a thing blah blah blah blah blah blah blah blah} };
+```
