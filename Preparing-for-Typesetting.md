@@ -27,4 +27,6 @@ Things to look out for:
 * Are captions correct
 * Is the content & styling of it correct, including any in-text formatting (for example emboldening part of a sentence)
 
+For Non-English documents, the translator should be consulted to ensure that accents, and linguistic elements have correctly been typeset. 
+
 Once you (the document owner) is happy with the status of the document, the watermark will be removed and the version number set. At this stage, a `pdf` copy of the document will be sent as an attachment and this is the final version ready for distribution. 
