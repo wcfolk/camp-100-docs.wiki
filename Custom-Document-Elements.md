@@ -112,3 +112,12 @@ An example of a speech callout at (0,0) which is orange and has a left pointing 
 \node[c100-speech-callout, c100-sc-left, fill=c100-orange] at (0,0)
       {\parbox{0.4\textwidth}{1here is a thing blah blah blah blah blah blah blah blah} };
 ```
+
+## Large Fonts
+For large-font documents, the following line should be added as the first line of the document body (so directly after `\begin{document}`
+
+```latex
+\uselargefont
+```
+
+Standard font documents do not need defining as such.
